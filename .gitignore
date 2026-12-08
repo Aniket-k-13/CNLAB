@@ -1,0 +1,4 @@
+received/
+received_files/
+*.log
+.vscode/
